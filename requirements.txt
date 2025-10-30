@@ -1,0 +1,9 @@
+fpdf
+reportlab
+# tkinter and sqlite3 are part of the Python standard library, but listed here for clarity
+python-barcode
+Pillow
+opencv-python
+pywhatkit
+selenium
+webdriver-manager
